@@ -4,13 +4,13 @@
             <element>name</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-26 07:18:26</sys_created_on>
-            <sys_id>2ed59e839391df506add33277bba10af</sys_id>
+            <sys_created_on>2026-12-28 14:20:51</sys_created_on>
+            <sys_id>f1b9c2bb939917906add33277bba1003</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">317b820f93959f506add33277bba10d1</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-26 07:18:26</sys_updated_on>
+            <sys_updated_on>2026-12-28 14:20:51</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>manufacturer</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-26 07:18:26</sys_created_on>
-            <sys_id>e6d59e839391df506add33277bba10b0</sys_id>
+            <sys_created_on>2026-12-28 14:20:51</sys_created_on>
+            <sys_id>f5b9c2bb939917906add33277bba1004</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">317b820f93959f506add33277bba10d1</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-26 07:18:26</sys_updated_on>
+            <sys_updated_on>2026-12-28 14:20:51</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>device_category</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-26 07:18:26</sys_created_on>
-            <sys_id>a2d59e839391df506add33277bba10b1</sys_id>
+            <sys_created_on>2026-12-28 14:20:51</sys_created_on>
+            <sys_id>b1b9c2bb939917906add33277bba1005</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">317b820f93959f506add33277bba10d1</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-26 07:18:26</sys_updated_on>
+            <sys_updated_on>2026-12-28 14:20:51</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>.split</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-26 07:18:26</sys_created_on>
-            <sys_id>6ed59e839391df506add33277bba10b1</sys_id>
+            <sys_created_on>2026-12-28 14:20:51</sys_created_on>
+            <sys_id>7db9c2bb939917906add33277bba1005</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">317b820f93959f506add33277bba10d1</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-26 07:18:26</sys_updated_on>
+            <sys_updated_on>2026-12-28 14:20:51</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>model_number</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-26 07:18:26</sys_created_on>
-            <sys_id>2ad59e839391df506add33277bba10b2</sys_id>
+            <sys_created_on>2026-12-28 14:20:51</sys_created_on>
+            <sys_id>7db9c2bb939917906add33277bba102b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">317b820f93959f506add33277bba10d1</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-26 07:18:26</sys_updated_on>
+            <sys_updated_on>2026-12-28 14:20:51</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -74,41 +74,55 @@
             <element>owned_by</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-26 07:18:26</sys_created_on>
-            <sys_id>e2d59e839391df506add33277bba10b3</sys_id>
+            <sys_created_on>2026-12-28 14:20:51</sys_created_on>
+            <sys_id>39b9c2bb939917906add33277bba102c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">317b820f93959f506add33277bba10d1</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-26 07:18:26</sys_updated_on>
+            <sys_updated_on>2026-12-28 14:20:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>asset_tag</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-28 14:20:51</sys_created_on>
+            <sys_id>f1b9c2bb939917906add33277bba102d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">317b820f93959f506add33277bba10d1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-28 14:20:51</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>6</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-26 07:18:26</sys_created_on>
-            <sys_id>aed59e839391df506add33277bba10b3</sys_id>
+            <sys_created_on>2026-12-28 14:20:51</sys_created_on>
+            <sys_id>bdb9c2bb939917906add33277bba102d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">317b820f93959f506add33277bba10d1</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-26 07:18:26</sys_updated_on>
+            <sys_updated_on>2026-12-28 14:20:51</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>short_description</element>
-            <position>7</position>
+            <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-26 07:18:26</sys_created_on>
-            <sys_id>6ad59e839391df506add33277bba10b4</sys_id>
+            <sys_created_on>2026-12-28 14:20:51</sys_created_on>
+            <sys_id>79b9c2bb939917906add33277bba102e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">317b820f93959f506add33277bba10d1</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-26 07:18:26</sys_updated_on>
+            <sys_updated_on>2026-12-28 14:20:51</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
