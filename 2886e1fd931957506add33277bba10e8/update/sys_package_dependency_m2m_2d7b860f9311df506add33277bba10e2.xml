@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Configuration Management (CMDB)" source="com.snc.cmdb">dd0f99c0a5a103108bb220b7a4d21246</dependency>
+        <min_version>1.1</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 06:33:01</sys_created_on>
+        <sys_id>2d7b860f9311df506add33277bba10e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 06:33:01</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

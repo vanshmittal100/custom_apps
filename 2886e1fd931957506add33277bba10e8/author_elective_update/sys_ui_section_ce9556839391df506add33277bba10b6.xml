@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New section 1" section_id="ce9556839391df506add33277bba10b6" sys_domain="global" table="x_1731304_techwi_0_ai_devices" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-26 07:17:18</sys_created_on>
+            <sys_id>4e9556839391df506add33277bba10e8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">ce9556839391df506add33277bba10b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-26 07:17:18</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New section 1</caption>
+            <header>false</header>
+            <name>x_1731304_techwi_0_ai_devices</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-26 07:17:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ce9556839391df506add33277bba10b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1731304_techwi_0_ai_devices</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope>
+            <sys_update_name>sys_ui_section_ce9556839391df506add33277bba10b6</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-26 07:17:18</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</application>
+        <file_path/>
+        <instance_id>ea2ad18893b862d0d9f6ddd548373c6e</instance_id>
+        <instance_name>dev315918</instance_name>
+        <name>sys_ui_section_ce9556839391df506add33277bba10b6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New section 1" section_id="ce9556839391df506add33277bba10b6" sys_domain="global" table="x_1731304_techwi_0_ai_devices" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>short_description</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-26 07:17:18</sys_created_on><sys_id>4e9556839391df506add33277bba10e8</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1731304_techwi_0_ai_devices" sys_domain="global" view="Default view">ce9556839391df506add33277bba10b6</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-26 07:17:18</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New section 1</caption><header>false</header><name>x_1731304_techwi_0_ai_devices</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-26 07:17:18</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ce9556839391df506add33277bba10b6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1731304_techwi_0_ai_devices</sys_name><sys_overrides/><sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package><sys_policy/><sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope><sys_update_name>sys_ui_section_ce9556839391df506add33277bba10b6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-26 07:17:18</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>2021445981</payload_hash>
+        <record_name>AI Devices</record_name>
+        <reverted_from/>
+        <source>e086e1fd931957506add33277bba10ee</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 07:17:18</sys_created_on>
+        <sys_id>069556839391df506add33277bba10ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b1360a360000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 07:17:18</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>06955683bc91df5009028f25add9f1eb</update_guid>
+        <update_guid_history>06955683bc91df5009028f25add9f1eb:2021445981</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 07:18:25</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>2d3a819857704b52925a45c361ca8051</sys_id>
+        <sys_metadata>ce9556839391df506add33277bba10b6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New section 1</sys_name>
+        <sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package>
+        <sys_parent display_value="Techwi 0 Ai Devices">bc7b460f9311df506add33277bba1062</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope>
+        <sys_scope_delete display_value="">387147ccfe3248f8aa240488520b60d1</sys_scope_delete>
+        <sys_update_name>sys_ui_section_ce9556839391df506add33277bba10b6</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_ce9556839391df506add33277bba10b6">069556839391df506add33277bba10ec</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 07:18:25</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

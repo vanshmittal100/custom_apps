@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.15.0",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-1731304-tech-with-vansh",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-1731304-tech-with-vansh@1.0.0?sys_scope_id=2886e1fd931957506add33277bba10e8",
+      "description": "Device Management and Process Deliveries",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-1731304-tech-with-vansh@1.0.0?sys_scope_id=2886e1fd931957506add33277bba10e8"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-1731304-tech-with-vansh@1.0.0?sys_scope_id=2886e1fd931957506add33277bba10e8"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1731304_techwi_0/x-1731304-tech-with-vansh/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 06:47:18</sys_created_on>
+        <sys_id>6f51b6b10dbf4dc7b45a593ec654050d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1731304_techwi_0/x-1731304-tech-with-vansh/1.0.0/bom.json</sys_name>
+        <sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope>
+        <sys_update_name>sys_module_6f51b6b10dbf4dc7b45a593ec654050d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 06:47:18</sys_updated_on>
+    </sys_module>
+</record_update>
