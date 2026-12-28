@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="TechWithVansh">73ddce039351df506add33277bba1089</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <karuna_route/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>My Applications</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>sys_app</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 07:00:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3e315a0f9311df506add33277bba10cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>My Applications</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope>
+        <sys_update_name>sys_app_module_3e315a0f9311df506add33277bba10cb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 07:00:08</sys_updated_on>
+        <timeline_page/>
+        <title>My Applications</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</application>
+        <file_path/>
+        <instance_id>ea2ad18893b862d0d9f6ddd548373c6e</instance_id>
+        <instance_name>dev315918</instance_name>
+        <name>sys_app_module_3e315a0f9311df506add33277bba10cb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="TechWithVansh">73ddce039351df506add33277bba1089</application><assessment/><device_type/><filter/><hint/><homepage/><image/><karuna_route/><link_type>LIST</link_type><map_page/><mobile_title>My Applications</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>sys_app</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-26 07:00:08</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3e315a0f9311df506add33277bba10cb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>My Applications</sys_name><sys_overrides/><sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package><sys_policy/><sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope><sys_update_name>sys_app_module_3e315a0f9311df506add33277bba10cb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-26 07:00:08</sys_updated_on><timeline_page/><title>My Applications</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-789047190</payload_hash>
+        <record_name>My Applications</record_name>
+        <reverted_from/>
+        <source>e086e1fd931957506add33277bba10ee</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 07:00:08</sys_created_on>
+        <sys_id>32a15e0b9351df506add33277bba105d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b12654700000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 07:00:08</sys_updated_on>
+        <type>Module</type>
+        <update_guid>b2a1da03ae51df50674db28e12104997</update_guid>
+        <update_guid_history>b2a1da03ae51df50674db28e12104997:-789047190</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="My Applications">7b57dbc79399df506add33277bba107e</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 12:04:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>db326fe8a47e4af2aac8627636527764</sys_id>
+        <sys_metadata>3e315a0f9311df506add33277bba10cb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>My Applications</sys_name>
+        <sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope>
+        <sys_scope_delete display_value="">387147ccfe3248f8aa240488520b60d1</sys_scope_delete>
+        <sys_update_name>sys_app_module_3e315a0f9311df506add33277bba10cb</sys_update_name>
+        <sys_update_version display_value="sys_app_module_3e315a0f9311df506add33277bba10cb">32a15e0b9351df506add33277bba105d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 12:04:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

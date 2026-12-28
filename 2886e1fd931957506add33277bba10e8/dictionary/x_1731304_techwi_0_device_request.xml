@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5c28a5b1935957506add33277bba1033" extends="task" label="Device Request" max_length="40" name="x_1731304_techwi_0_device_request" type="collection">
+        <element label="Reuestor Name" mandatory="true" max_length="32" name="reuestor_name" reference="sys_user" type="reference"/>
+        <element label="Device Description" max_length="3000" name="device_description" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Quantity" max_length="40" name="quantity" type="integer"/>
+        <element label="Model" max_length="40" name="model" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Reminder For Pickup" max_length="255" name="reminder_for_pickup" type="glide_date_time"/>
+        <element label="Delivery Date" max_length="255" name="delivery_date" type="glide_date"/>
+        <element label="Total Cost" max_length="20" name="pric0" read_only="true" read_only_option="display_read_only" type="price"/>
+        <element label="Warranty Expiration" max_length="255" name="warranty_expiration" read_only="true" read_only_option="display_read_only" type="glide_date"/>
+        <element label="Reminder For Pickup" max_length="255" name="reminder_for_picku0" type="glide_date_time"/>
+        <element label="Device Name" mandatory="true" max_length="32" name="device_name" reference="x_1731304_techwi_0_ai_devices" type="reference"/>
+        <element choice="1" label="State" max_length="255" name="stat0" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Delivery Failed" sequence="2" value="Delivery Failed"/>
+                <element inactive_on_update="false" label="Delivered" sequence="0" value="Delivered"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="In Progress"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="Cancelled"/>
+            </choice>
+        </element>
+        <element label="Price" max_length="20" name="price" read_only="true" read_only_option="display_read_only" type="price"/>
+    </element>
+</database>

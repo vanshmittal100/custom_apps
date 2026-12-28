@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>reminder_for_picku0</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 17:22:50</sys_created_on>
+        <sys_id>3910a49393d113906add33277bba1070</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>reminder_for_picku0</sys_name>
+        <sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope>
+        <sys_update_name>sys_ui_policy_action_3910a49393d113906add33277bba1070</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 17:26:42</sys_updated_on>
+        <table>x_1731304_techwi_0_device_request</table>
+        <ui_policy display_value="Hide Pickup Date">d8ef9c5393d113906add33277bba10f9</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=3910a49393d113906add33277bba1070"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</application>
+        <file_path/>
+        <instance_id>ea2ad18893b862d0d9f6ddd548373c6e</instance_id>
+        <instance_name>dev315918</instance_name>
+        <name>sys_ui_policy_action_3910a49393d113906add33277bba1070</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>reminder_for_picku0</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-26 17:22:50</sys_created_on><sys_id>3910a49393d113906add33277bba1070</sys_id><sys_mod_count>1</sys_mod_count><sys_name>reminder_for_picku0</sys_name><sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package><sys_policy/><sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope><sys_update_name>sys_ui_policy_action_3910a49393d113906add33277bba1070</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-26 17:26:42</sys_updated_on><table>x_1731304_techwi_0_device_request</table><ui_policy display_value="Hide Pickup Date">d8ef9c5393d113906add33277bba10f9</ui_policy><value/><value_action>ignore</value_action><visible>true</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=3910a49393d113906add33277bba1070"/></record_update>]]></payload>
+        <payload_hash>1666842228</payload_hash>
+        <record_name>reminder_for_picku0</record_name>
+        <reverted_from/>
+        <source>e086e1fd931957506add33277bba10ee</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 17:26:42</sys_created_on>
+        <sys_id>bc11241793d113906add33277bba1088</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b363f5ea0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 17:26:42</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>7011a017b3d113901ae991b642e21e96</update_guid>
+        <update_guid_history>7011a017b3d113901ae991b642e21e96:1666842228,0830689305d11390d8946d8c01f271ac:1072332532</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 17:27:04</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>11b22dd450bc44c09be31b0c32232e40</sys_id>
+        <sys_metadata>3910a49393d113906add33277bba1070</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>reminder_for_picku0</sys_name>
+        <sys_package display_value="TechWithVansh" source="x_1731304_techwi_0">2886e1fd931957506add33277bba10e8</sys_package>
+        <sys_parent display_value="Hide Pickup Date">d8ef9c5393d113906add33277bba10f9</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="TechWithVansh">2886e1fd931957506add33277bba10e8</sys_scope>
+        <sys_scope_delete display_value="">387147ccfe3248f8aa240488520b60d1</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_3910a49393d113906add33277bba1070</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_3910a49393d113906add33277bba1070">bc11241793d113906add33277bba1088</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 17:27:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
